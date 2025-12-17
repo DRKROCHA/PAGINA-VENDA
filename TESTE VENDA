@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página de Vendas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 30px;
+    }
+    .btn {
+      display: inline-block;
+      background: #22c55e;
+      color: #022c22;
+      padding: 15px 30px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #93c5fd;
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    .price {
+      font-size: 2.5rem;
+      color: #22c55e;
+      margin: 20px 0;
+    }
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Transforme conhecimento em resultado real</h1>
+    <p>Uma solução prática para quem quer sair do zero e chegar ao próximo nível sem perder tempo.</p>
+    <a href="#comprar" class="btn">Quero começar agora</a>
+  </header>
+
+  <!-- PROBLEMA -->
+  <section>
+    <h2>Você se identifica com isso?</h2>
+    <div class="cards">
+      <div class="card">Falta de direção clara</div>
+      <div class="card">Muito conteúdo e pouco resultado</div>
+      <div class="card">Medo de investir tempo e errar</div>
+    </div>
+  </section>
+
+  <!-- SOLUÇÃO -->
+  <section>
+    <h2>A solução</h2>
+    <p><strong>[Nome do Produto]</strong> foi criado para guiar você passo a passo até o resultado desejado, sem atalhos confusos.</p>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section>
+    <h2>O que você vai conquistar</h2>
+    <div class="cards">
+      <div class="card">Mais clareza e confiança</div>
+      <div class="card">Resultados aplicáveis na prática</div>
+      <div class="card">Evolução constante</div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section id="comprar">
+    <h2>Oferta Especial</h2>
+    <p>Acesso completo por um investimento único</p>
+    <div class="price">R$ 97,00</div>
+    <a href="#" class="btn">Garantir minha vaga</a>
+    <p>Garantia de 7 dias. Risco zero.</p>
+  </section>
+
+  <!-- PROVA SOCIAL -->
+  <section>
+    <h2>O que dizem</h2>
+    <div class="cards">
+      <div class="card">"Simples, direto e funciona."</div>
+      <div class="card">"Finalmente algo que fez sentido."</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
